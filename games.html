@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunar Hub | Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span style="color:white; font-weight:bold; font-size:1.5rem;">Lunar</span><span style="color:var(--primary); font-weight:bold; font-size:1.5rem;">Hub</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" class="active">Games</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="rules.html">Rules</a></li>
+            </ul>
+        </nav>
+        <div class="header-buttons">
+            <button class="btn-discord">Discord</button>
+        </div>
+    </header>
+
+    <section class="games-section">
+        <h2 class="section-title hidden-element">JOGOS SUPORTADOS</h2>
+        
+        <div class="hidden-element" style="text-align:center; margin-bottom:40px;">
+            <input type="text" id="gameSearch" placeholder="Pesquisar jogo..." style="padding:15px; width:50%; border-radius:30px; border:none; background:#111; color:white;">
+        </div>
+
+        <div class="games-grid">
+            <div class="game-card hidden-element" data-name="blox fruits">
+                <div class="game-bg" style="background: url('https://tr.rbxcdn.com/e89025c8623b3796d13d78c3c299292d/768/432/Image/Png');"></div>
+                <div class="game-info">
+                    <span class="badge">Online</span>
+                    <h3>Blox Fruits</h3>
+                    <p>Auto Farm, ESP, PVP</p>
+                </div>
+            </div>
+
+            <div class="game-card hidden-element" data-name="bedwars" style="transition-delay: 100ms;">
+                <div class="game-bg" style="background: url('https://tr.rbxcdn.com/6c2063df4400c2653e0258163f910403/768/432/Image/Png');"></div>
+                <div class="game-info">
+                    <span class="badge">Online</span>
+                    <h3>BedWars</h3>
+                    <p>Killaura, Fly, Speed</p>
+                </div>
+            </div>
+
+            <div class="game-card hidden-element" data-name="da hood" style="transition-delay: 200ms;">
+                <div class="game-bg" style="background: url('https://tr.rbxcdn.com/5e9d9248408226057929497e2634d284/768/432/Image/Png');"></div>
+                <div class="game-info">
+                    <span class="badge">Update</span>
+                    <h3>Da Hood</h3>
+                    <p>Silent Aim, God Mode</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lunar Hub Store.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
